@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(165, 162, 134);
+}
+
+img{
+    width: 750px;
+}
+
+div{
+    padding: 5px;
+}
+
+div#principal{
+    width: 750px;
+}
+
+div#menu{
+    padding: 15px;
+    background-color: rgb(151, 147, 111);
+}
+
+div#menu > a{
+    color: rgb(22, 22, 119);
+    font-size: 1.1em;
+    text-decoration: none;
+}
+
+div#conteudo{
+    background-color: rgb(255, 255, 187);
+}
+
+h1{
+    color: rgb(41, 40, 40);
+    font-size: 25px;
+}
+
+h4{
+    text-align: center;
+}
+
+p{
+    color: rgb(50, 50, 120);
+}
+
